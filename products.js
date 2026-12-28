@@ -113,7 +113,7 @@ var PRODUCTS = [
     name: "Nengi’s Sunpetal",
     category: "Accessories",
     collection: "jewellery",
-    price: 35,
+    price: 45,
     status: "available",
     description: "An oval coconut-shell pendant with orange and gold Ankara petals on deep blue, paired with matching teardrop earrings and a gold-tone chain.",
     details: [["Weight", "Approx. 18 g (full set)"], ["Dimensions", "Pendant approx. 5 × 3.5 cm · teardrop earrings approx. 4 cm drop · chain approx. 45 cm"]],
