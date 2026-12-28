@@ -113,7 +113,7 @@ var PRODUCTS = [
     price: 35,
     status: "available",
     description: "An oval coconut-shell pendant with orange and gold Ankara petals on deep blue, paired with matching teardrop earrings and a gold-tone chain.",
-    details: [["Weight", ""], ["Dimensions", ""]],
+    details: [["Weight", "Approx. 18 g (full set)"], ["Dimensions", "Pendant approx. 5 × 3.5 cm · teardrop earrings approx. 4 cm drop · chain approx. 45 cm"]],
     photos: [
       { src: "images/products/jewellery/nengis-sunpetal.jpg", caption: "Finished set" },
       { src: "images/products/jewellery/nengis-sunpetal-packaging.jpg", caption: "Gift box and set" }
@@ -127,7 +127,7 @@ var PRODUCTS = [
     price: 35,
     status: "available",
     description: "A pebble-shaped pendant and matching drop earrings in soft cream, grey and rust, finished with a chocolate-brown cotton cord.",
-    details: [["Weight", ""], ["Dimensions", ""]],
+    details: [["Weight", "Approx. 20 g (full set)"], ["Dimensions", "Pendant approx. 5.5 × 4.5 cm · drop earrings approx. 3.5 cm · cotton cord approx. 45 cm"]],
     photos: [
       { src: "images/products/jewellery/soft-earth.jpg", caption: "Finished set" },
       { src: "images/products/jewellery/soft-earth-packaging.jpg", caption: "Gift box and set" }
@@ -141,7 +141,7 @@ var PRODUCTS = [
     price: 40,
     status: "available",
     description: "A round coconut-shell pendant framing a deep red Ankara rose, with half-moon drop earrings and a gold-tone chain.",
-    details: [["Weight", ""], ["Dimensions", ""]],
+    details: [["Weight", "Approx. 20 g (full set)"], ["Dimensions", "Round pendant approx. 5 cm across · half-moon earrings approx. 3 cm drop · chain approx. 45 cm"]],
     photos: [
       { src: "images/products/jewellery/velvet-rose.jpg", caption: "Finished set" },
       { src: "images/products/jewellery/velvet-rose-packaging.jpg", caption: "Gift box and set" }
@@ -155,7 +155,7 @@ var PRODUCTS = [
     price: 35,
     status: "available",
     description: "A heart-shaped pendant with tiny red and yellow flowers against black, paired with matching heart drops and a matte black cotton cord.",
-    details: [["Weight", ""], ["Dimensions", ""]],
+    details: [["Weight", "Approx. 18 g (full set)"], ["Dimensions", "Heart pendant approx. 5 × 5 cm · heart earrings approx. 3 cm drop · cotton cord approx. 45 cm"]],
     photos: [
       { src: "images/products/jewellery/midnight-garden.jpg", caption: "Finished set" },
       { src: "images/products/jewellery/midnight-garden-packaging.jpg", caption: "Gift box and set" }
@@ -169,7 +169,7 @@ var PRODUCTS = [
     price: 35,
     status: "available",
     description: "An orange, black and cream geometric print set into a long coconut-shell pendant, with matching bar drops and a matte black cotton cord.",
-    details: [["Weight", ""], ["Dimensions", ""]],
+    details: [["Weight", "Approx. 16 g (full set)"], ["Dimensions", "Pendant approx. 6 × 2 cm · bar earrings approx. 4 cm drop · cotton cord approx. 45 cm"]],
     photos: [
       { src: "images/products/jewellery/ember-rhythm.jpg", caption: "Finished set" },
       { src: "images/products/jewellery/ember-rhythm-packaging.jpg", caption: "Gift box and set" }
@@ -183,7 +183,7 @@ var PRODUCTS = [
     price: 40,
     status: "available",
     description: "A fan-shaped pendant with streaks of teal and orange, paired with matching fan drops and a chocolate-brown cotton cord.",
-    details: [["Weight", ""], ["Dimensions", ""]],
+    details: [["Weight", "Approx. 18 g (full set)"], ["Dimensions", "Fan pendant approx. 6 × 4 cm · fan earrings approx. 3 cm drop · cotton cord approx. 45 cm"]],
     photos: [
       { src: "images/products/jewellery/lagoon-flame.jpg", caption: "Finished set" },
       { src: "images/products/jewellery/lagoon-flame-packaging.jpg", caption: "Gift box and set" }
@@ -197,7 +197,7 @@ var PRODUCTS = [
     price: 35,
     status: "available",
     description: "A leaf-shaped coconut-shell pendant and matching drop earrings in a cream and green floral print, finished with a matching fabric tie.",
-    details: [["Weight", ""], ["Dimensions", ""]],
+    details: [["Weight", "Approx. 16 g (full set)"], ["Dimensions", "Leaf pendant approx. 6 × 3 cm · leaf earrings approx. 4 cm drop · fabric tie approx. 45 cm"]],
     photos: [
       { src: "images/products/jewellery/little-green-meadow.jpg", caption: "Finished set" },
       { src: "images/products/jewellery/little-green-meadow-packaging.jpg", caption: "Gift box and set" }
