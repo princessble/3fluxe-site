@@ -1,0 +1,207 @@
+/* ==========================================================
+   3FLUXE PRODUCT LIST  —  edit prices, text and status HERE
+   ----------------------------------------------------------
+   Every page (homepage, catalogue, jewellery, product pages
+   and the bag) reads from this one file.
+
+   PRICE      a number with no € sign, e.g.  price: 35,
+   STATUS     "available"    shows an "Order on WhatsApp" button
+              "coming-soon"  shows "Coming soon"
+              "ask"          shows "Ask about this piece" (WhatsApp)
+   DETAILS    rows on the product page. Leave the second
+              part empty "" and it shows "To be confirmed".
+   PHOTOS     the first photo that exists becomes the main
+              image. Put files in images/products/.
+              label: true adds a small tag on the photo.
+   readyToOrder: true  also shows it on the homepage.
+
+   ADD A PRODUCT: copy a whole { ... }, block, paste it
+   below, give it a new id (lowercase-with-dashes) and edit.
+   Keep the commas between blocks.
+   ========================================================== */
+
+var WHATSAPP_NUMBER = "353894222652";   // no + and no spaces
+
+// Shown on every jewellery product page
+var JEWELLERY_INCLUDES = "Includes one pendant necklace and one pair of gold-tone hook earrings.";
+
+var JEWELLERY_INTRO = "Coconut shell, Ankara and a little gold. Each 3Fluxe set pairs a shaped coconut-shell pendant with matching drop earrings, finished with a print chosen for that design.";
+
+var PRODUCTS = [
+
+  /* ---------------- HAIR ---------------- */
+  {
+    id: "nengi-midnight-spiral-bob",
+    name: "Nengi Midnight Spiral Bob Wig",
+    pageTitle: "3Fluxe Nengi Midnight Spiral Bob Wig | Colour 01 Black",
+    category: "Hair",
+    price: 45,
+    status: "available",
+    readyToOrder: true,
+    summary: "A short synthetic wig with defined spiral curls and a side part.",
+    description: "A short, side-parted bob with defined black spiral curls, made with 100% synthetic hair.",
+    details: [
+      ["Colour", "01 · Black"],
+      ["Hair", "100% synthetic"]
+    ],
+    photos: [
+      { src: "images/products/nengi-midnight-spiral-bob.jpg", caption: "Nengi Midnight Spiral wig with its box" }
+    ]
+  },
+  {
+    id: "oluchi-colour-01-20in",
+    name: "Oluchi Colour 01 | 20 Inches",
+    pageTitle: "3Fluxe Oluchi Colour 01 | 20 Inches",
+    category: "Hair",
+    price: 25,
+    status: "available",
+    readyToOrder: true,
+    summary: "Made with 100% synthetic hair using two bundles for a fuller look.",
+    description: "Made with 100% synthetic hair using two bundles for a fuller look.",
+    details: [
+      ["Length", "20 inches (50.8 cm)"],
+      ["Hair", "100% synthetic"]
+    ],
+    photos: [
+      { src: "images/products/oluchi-colour-01-20in.jpg", caption: "Oluchi Colour 01 packaging and machine-sewn weft" }
+    ]
+  },
+
+  /* ---------------- READY-TO-WEAR ---------------- */
+  {
+    id: "gold-buba-shirt",
+    name: "Gold Buba Shirt",
+    brand: "3Fluxe",
+    category: "Ready-to-wear",
+    status: "available",
+    readyToOrder: true,
+    summary: "A relaxed-fit indigo denim buba shirt with wide Ankara-trimmed sleeves, gold piping, a lace-up neckline and two front patch pockets.",
+    description: "A relaxed-fit indigo denim buba shirt with wide Ankara-trimmed sleeves, gold piping, a lace-up neckline and two front patch pockets.",
+    // UK / Ireland size, EU, US, single price, bulk price per shirt
+    sizes: [
+      { uk: "8",  eu: "36", us: "4",  price: 50, bulk: 40 },
+      { uk: "10", eu: "38", us: "6",  price: 52, bulk: 42 },
+      { uk: "12", eu: "40", us: "8",  price: 54, bulk: 44 },
+      { uk: "14", eu: "42", us: "10", price: 56, bulk: 46 },
+      { uk: "16", eu: "44", us: "12", price: 58, bulk: 48 },
+      { uk: "18", eu: "46", us: "14", price: 60, bulk: 50 },
+      { uk: "20", eu: "48", us: "16", price: 62, bulk: 52 },
+      { uk: "22", eu: "50", us: "18", price: 64, bulk: 54 }
+    ],
+    bulk: {
+      minimum: 25,
+      text: "Ordering for a shop, group or event? Bulk prices start at €40 per shirt with a minimum order of 25 pieces. You can mix sizes within the same order. Your total depends on the sizes selected. Shipping is charged separately on all orders."
+    },
+    details: [
+      ["Garment measurements", ""]
+    ],
+    photos: [
+      { src: "images/products/gold-buba-shirt.jpg", caption: "Gold Buba Shirt" },
+      { src: "images/products/gold-buba-shirt-styling.jpg", caption: "Styling preview", label: true }
+    ]
+  },
+
+  /* ---------------- COCONUT SHELL & ANKARA JEWELLERY ----------------
+     Main photo: add a finished-product photo named like
+     images/products/jewellery/velvet-rose.jpg and it becomes the
+     main image. Until then the gift box photo is shown.        */
+  {
+    id: "nengis-sunpetal",
+    name: "Nengi’s Sunpetal",
+    category: "Accessories",
+    collection: "jewellery",
+    price: 35,
+    status: "available",
+    description: "An oval coconut-shell pendant with orange and gold Ankara petals on deep blue, paired with matching teardrop earrings and a gold-tone chain.",
+    details: [["Weight", ""], ["Dimensions", ""]],
+    photos: [
+      { src: "images/products/jewellery/nengis-sunpetal.jpg", caption: "Finished set" },
+      { src: "images/products/jewellery/nengis-sunpetal-packaging.jpg", caption: "Gift box and set" }
+    ]
+  },
+  {
+    id: "soft-earth",
+    name: "Soft Earth",
+    category: "Accessories",
+    collection: "jewellery",
+    price: 35,
+    status: "available",
+    description: "A pebble-shaped pendant and matching drop earrings in soft cream, grey and rust, finished with a chocolate-brown cotton cord.",
+    details: [["Weight", ""], ["Dimensions", ""]],
+    photos: [
+      { src: "images/products/jewellery/soft-earth.jpg", caption: "Finished set" },
+      { src: "images/products/jewellery/soft-earth-packaging.jpg", caption: "Gift box and set" }
+    ]
+  },
+  {
+    id: "velvet-rose",
+    name: "Velvet Rose",
+    category: "Accessories",
+    collection: "jewellery",
+    price: 40,
+    status: "available",
+    description: "A round coconut-shell pendant framing a deep red Ankara rose, with half-moon drop earrings and a gold-tone chain.",
+    details: [["Weight", ""], ["Dimensions", ""]],
+    photos: [
+      { src: "images/products/jewellery/velvet-rose.jpg", caption: "Finished set" },
+      { src: "images/products/jewellery/velvet-rose-packaging.jpg", caption: "Gift box and set" }
+    ]
+  },
+  {
+    id: "midnight-garden",
+    name: "Midnight Garden",
+    category: "Accessories",
+    collection: "jewellery",
+    price: 35,
+    status: "available",
+    description: "A heart-shaped pendant with tiny red and yellow flowers against black, paired with matching heart drops and a matte black cotton cord.",
+    details: [["Weight", ""], ["Dimensions", ""]],
+    photos: [
+      { src: "images/products/jewellery/midnight-garden.jpg", caption: "Finished set" },
+      { src: "images/products/jewellery/midnight-garden-packaging.jpg", caption: "Gift box and set" }
+    ]
+  },
+  {
+    id: "ember-rhythm",
+    name: "Ember Rhythm",
+    category: "Accessories",
+    collection: "jewellery",
+    price: 35,
+    status: "available",
+    description: "An orange, black and cream geometric print set into a long coconut-shell pendant, with matching bar drops and a matte black cotton cord.",
+    details: [["Weight", ""], ["Dimensions", ""]],
+    photos: [
+      { src: "images/products/jewellery/ember-rhythm.jpg", caption: "Finished set" },
+      { src: "images/products/jewellery/ember-rhythm-packaging.jpg", caption: "Gift box and set" }
+    ]
+  },
+  {
+    id: "lagoon-flame",
+    name: "Lagoon Flame",
+    category: "Accessories",
+    collection: "jewellery",
+    price: 40,
+    status: "available",
+    description: "A fan-shaped pendant with streaks of teal and orange, paired with matching fan drops and a chocolate-brown cotton cord.",
+    details: [["Weight", ""], ["Dimensions", ""]],
+    photos: [
+      { src: "images/products/jewellery/lagoon-flame.jpg", caption: "Finished set" },
+      { src: "images/products/jewellery/lagoon-flame-packaging.jpg", caption: "Gift box and set" }
+    ]
+  },
+  {
+    id: "little-green-meadow",
+    name: "Little Green Meadow",
+    category: "Accessories",
+    collection: "jewellery",
+    price: 35,
+    status: "available",
+    description: "A leaf-shaped coconut-shell pendant and matching drop earrings in a cream and green floral print, finished with a matching fabric tie.",
+    details: [["Weight", ""], ["Dimensions", ""]],
+    photos: [
+      { src: "images/products/jewellery/little-green-meadow.jpg", caption: "Finished set" },
+      { src: "images/products/jewellery/little-green-meadow-packaging.jpg", caption: "Gift box and set" }
+    ]
+  }
+
+];
