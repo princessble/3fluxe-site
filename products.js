@@ -14,6 +14,8 @@
               image. Put files in images/products/.
               label: true adds a small tag on the photo.
    readyToOrder: true  also shows it on the homepage.
+   orderName  (optional) the name used in the WhatsApp order message,
+              if it should read differently from the product name.
 
    ADD A PRODUCT: copy a whole { ... }, block, paste it
    below, give it a new id (lowercase-with-dashes) and edit.
@@ -51,6 +53,7 @@ var PRODUCTS = [
   {
     id: "oluchi-colour-01-20in",
     name: "Oluchi Colour 01 | 20 Inches",
+    orderName: "Oluchi Colour 01 (20 inches)",   // name used in the WhatsApp order message
     pageTitle: "3Fluxe Oluchi Colour 01 | 20 Inches",
     category: "Hair",
     price: 25,

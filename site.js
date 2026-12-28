@@ -88,6 +88,15 @@
     next();
   }
 
+  /* ---------- WhatsApp order message ----------
+     Uses orderName from products.js if given, otherwise the product name
+     ("jewellery set" is added for the jewellery collection). */
+  function orderMessage(p, size, price) {
+    var name = p.orderName || (p.collection === "jewellery" ? p.name + " jewellery set" : p.name);
+    return "Hi 3Fluxe, I’d like to order the " + name + (size ? " in UK size " + size : "") +
+      (price ? " for " + price : "") + ". Is it available, and how much is delivery to [town/country]?";
+  }
+
   /* ---------- buttons ---------- */
   function buyButton(p, size, wide) {
     var cls = "btn" + (wide ? " block" : "");
@@ -101,8 +110,7 @@
       var s = p.sizes ? p.sizes.filter(function (x) { return x.uk === size; })[0] : null;
       var price = s ? money(s.price) : (p.price != null && p.price !== "" ? money(p.price) : "");
       var o = el("a", cls);
-      o.href = waLink("Hi 3Fluxe, I'd like to order the " + p.name + (size ? " in UK size " + size : "") +
-        (price ? " (" + price + ")" : "") + ".\nName:\nDelivery address:");
+      o.href = waLink(orderMessage(p, size, price));
       o.target = "_blank"; o.rel = "noopener";
       o.innerHTML = waIcon; o.appendChild(document.createTextNode("Order on WhatsApp"));
       return o;
