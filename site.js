@@ -92,6 +92,10 @@
      Uses orderName from products.js if given, otherwise the product name
      ("jewellery set" is added for the jewellery collection). */
   function orderMessage(p, size, price) {
+    if (p.code) {
+      return "Hi 3Fluxe, I’d like to order " + (p.orderName || p.name) + " (" + p.code + ")" +
+        (price ? " for " + price : "") + ". Is it available, and how much is delivery to [town/country]?";
+    }
     var name = p.orderName || (p.collection === "jewellery" ? p.name + " jewellery set" : p.name);
     return "Hi 3Fluxe, I’d like to order the " + name + (size ? " in UK size " + size : "") +
       (price ? " for " + price : "") + ". Is it available, and how much is delivery to [town/country]?";
@@ -129,10 +133,12 @@
     showPhoto(fig, p.photos || []);
     var body = el("div", "card-body");
     var h = el("h3"); var hl = el("a", null, p.name); hl.href = link(p); h.appendChild(hl); body.appendChild(h);
+    if (p.code) body.appendChild(el("p", "card-code", p.code));
     var line = el("p", "card-price", fromPrice(p));
     if (p.status === "coming-soon") line.appendChild(el("span", "pill", "Coming soon"));
     body.appendChild(line);
-    if (p.summary) body.appendChild(el("p", "card-summary", p.summary));
+    var summary = p.summary || (p.code ? p.description : "");
+    if (summary) body.appendChild(el("p", "card-summary", summary));
     body.appendChild(buyButton(p, null, true));
     c.appendChild(body);
     return c;
@@ -142,6 +148,7 @@
     var items = LIST.filter(function (p) {
       if (key === "ready") return p.readyToOrder;
       if (key === "jewellery") return p.collection === "jewellery";
+      if (key === "necklaces") return p.collection === "necklaces";
       return p.category === key;
     });
     var limit = Number(grid.getAttribute("data-limit")) || items.length;
@@ -173,9 +180,9 @@
     }
     document.title = p.pageTitle || (p.name + " | 3Fluxe");
     var crumb = document.getElementById("crumb");
-    if (crumb) crumb.textContent = p.collection === "jewellery" ? "Coconut Shell & Ankara Jewellery" : p.category;
+    if (crumb) crumb.textContent = p.collection === "jewellery" ? "Coconut Shell & Ankara Jewellery" : p.collection === "necklaces" ? "The Ankara Necklace Collection" : p.category;
     var crumbLink = document.getElementById("crumb-link");
-    if (crumbLink) crumbLink.href = p.collection === "jewellery" ? "jewellery.html" : "catalogue.html#" + p.category.toLowerCase();
+    if (crumbLink) crumbLink.href = p.collection === "jewellery" ? "jewellery.html" : p.collection === "necklaces" ? "jewellery.html#necklaces" : "catalogue.html";
 
     var wrap = el("div", "pdp");
     /* gallery */
@@ -210,7 +217,7 @@
 
     /* info */
     var info = el("div", "info");
-    info.appendChild(el("p", "eyebrow", (p.brand || "3Fluxe") + " · " + (p.collection === "jewellery" ? "Jewellery" : p.category)));
+    info.appendChild(el("p", "eyebrow", (p.brand || "3Fluxe") + " · " + (p.collection === "jewellery" ? "Jewellery" : p.collection === "necklaces" ? "Ankara Necklace Collection" : p.category) + (p.code ? " · " + p.code : "")));
     var head = el("div", "title-row");
     head.appendChild(el("h1", null, p.name));
     var priceEl = el("p", "pdp-price", fromPrice(p));

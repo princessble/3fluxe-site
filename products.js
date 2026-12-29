@@ -205,6 +205,79 @@ var PRODUCTS = [
       { src: "images/products/jewellery/little-green-meadow.jpg", caption: "Finished set" },
       { src: "images/products/jewellery/little-green-meadow-packaging.jpg", caption: "Gift box and set" }
     ]
+  },
+
+  /* ---------------- THE ANKARA NECKLACE COLLECTION ----------------
+     code: the product code shown on the card and in the WhatsApp message */
+  {
+    id: "crimson-rosette",
+    name: "Crimson Rosette",
+    code: "3F-N01",
+    category: "Accessories",
+    collection: "necklaces",
+    price: 29,
+    status: "available",
+    description: "Red rose spirals on black Ankara. A bold necklace that brings colour to a simple dress.",
+    details: [["Product code", "3F-N01"], ["Weight", ""], ["Delivery", ""]],
+    photos: [
+      { src: "images/products/necklaces/crimson-rosette.jpg", caption: "Crimson Rosette necklace: red rose spirals on black Ankara" }
+    ]
+  },
+  {
+    id: "golden-crossweave",
+    name: "Golden Crossweave",
+    code: "3F-N02",
+    category: "Accessories",
+    collection: "necklaces",
+    price: 29,
+    status: "available",
+    description: "Gold and cream strokes cross over black Ankara, echoing our 3Fluxe colours.",
+    details: [["Product code", "3F-N02"], ["Weight", ""], ["Delivery", ""]],
+    photos: [
+      { src: "images/products/necklaces/golden-crossweave.jpg", caption: "Golden Crossweave necklace: gold and cream crossweave on black Ankara" }
+    ]
+  },
+  {
+    id: "canopy-gold",
+    name: "Canopy Gold",
+    code: "3F-N03",
+    category: "Accessories",
+    collection: "necklaces",
+    price: 29,
+    status: "available",
+    description: "Green leaves and cream botanical details on golden-yellow Ankara, inspired by sunlight through leaves.",
+    details: [["Product code", "3F-N03"], ["Weight", ""], ["Delivery", ""]],
+    photos: [
+      { src: "images/products/necklaces/canopy-gold.jpg", caption: "Canopy Gold necklace: green leaves on golden-yellow Ankara" }
+    ]
+  },
+  {
+    id: "scarlet-labyrinth",
+    name: "Scarlet Labyrinth",
+    code: "3F-N04",
+    category: "Accessories",
+    collection: "necklaces",
+    price: 29,
+    status: "available",
+    description: "Angular red, cream and black lines wrap around each bead in a striking maze-like print.",
+    details: [["Product code", "3F-N04"], ["Weight", ""], ["Delivery", ""]],
+    photos: [
+      { src: "images/products/necklaces/scarlet-labyrinth.jpg", caption: "Scarlet Labyrinth necklace: red, cream and black maze print" }
+    ]
+  },
+  {
+    id: "midnight-marigold",
+    name: "Midnight Marigold",
+    code: "3F-N05",
+    category: "Accessories",
+    collection: "necklaces",
+    price: 29,
+    status: "available",
+    description: "Small orange, red and yellow flowers brighten the dark fabric, like little blooms against an evening sky.",
+    details: [["Product code", "3F-N05"], ["Weight", ""], ["Delivery", ""]],
+    photos: [
+      { src: "images/products/necklaces/midnight-marigold.jpg", caption: "Midnight Marigold necklace: orange, red and yellow flowers on dark Ankara" }
+    ]
   }
 
 ];
