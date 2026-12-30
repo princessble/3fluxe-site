@@ -415,3 +415,12 @@ body.ivory .photo { background: #F3ECDD; }
 @media (max-width: 560px) { .necklace-grid .card h3 { font-size: 1.85rem; } .necklace-grid .card-price { font-size: 1.35rem; } }
 @media (max-width: 1240px) and (min-width: 1081px) { .nav ul { gap: 16px; } .nav a { font-size: 0.86rem; } }
 .necklace-grid .card-summary { color: var(--ink); opacity: .8; }
+
+/* story: purpose band and sign-off */
+.purpose { margin-top: 56px; padding-block: 32px; border-block: 1px solid var(--gold); display: grid; grid-template-columns: 1fr 2fr; gap: 16px 48px; align-items: start; }
+.purpose > * { min-width: 0; }
+.purpose-text { display: grid; gap: 14px; }
+.purpose-text p:first-child { font-family: var(--font-display); font-style: italic; font-size: clamp(1.3rem, 2.4vw, 1.6rem); line-height: 1.35; }
+@media (max-width: 860px) { .purpose { grid-template-columns: 1fr; } }
+.signature { display: grid; gap: 2px; }
+.story-tagline { font-family: var(--font-display); font-style: italic; font-size: 1.25rem; color: var(--muted); }
