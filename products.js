@@ -281,3 +281,17 @@ var PRODUCTS = [
   }
 
 ];
+
+/* ==========================================================
+   CUSTOMER REVIEWS  —  shown in "What our customers say"
+   Only add reviews from real customers who agreed to be named.
+   product:  what they bought (shown as the card title)
+   link:     optional product id from the list above, to link the title
+   ========================================================== */
+var REVIEWS = [
+  { product: "Custom Order",           link: "",                      name: "Mr & Mrs Kelvin", text: "I had a colour in mind but couldn’t explain exactly what I wanted. Blessing talked me through the options, and we picked a print I was really excited to wear." },
+  { product: "Soft Earth Set",         link: "soft-earth",            name: "Sophia",          text: "I usually take my earrings off halfway through the day, but I wore these until I got home. They felt really light." },
+  { product: "Oluchi Synthetic Wig",   link: "oluchi-colour-01-20in", name: "Ada",             text: "The first thing I noticed was how soft it felt. The length was just right for me, and I was happy with how it looked straight out of the pack." },
+  { product: "Braided Wig",            link: "",                      name: "Mabel",           text: "The braids looked neat, especially around the front. I bought it for a trip and ended up wearing it more than I planned." },
+  { product: "Nengi’s Sunpetal Set",   link: "nengis-sunpetal",       name: "Cynthia",         text: "I bought this as a gift for my sister and she put the earrings on straight away. The colours are even prettier in person." }
+];

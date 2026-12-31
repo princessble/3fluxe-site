@@ -163,6 +163,21 @@
     if (typeof JEWELLERY_INTRO !== "undefined") n.textContent = JEWELLERY_INTRO;
   });
 
+  /* ---------- customer reviews ---------- */
+  var reviewGrid = document.querySelector("[data-reviews]");
+  if (reviewGrid && typeof REVIEWS !== "undefined") {
+    REVIEWS.forEach(function (r) {
+      var c = el("figure", "review");
+      var h = el("h3");
+      if (r.link && find(r.link)) { var a = el("a", null, r.product); a.href = "product.html#" + r.link; h.appendChild(a); }
+      else h.textContent = r.product;
+      c.appendChild(h);
+      var q = el("blockquote"); q.appendChild(el("p", null, "“" + r.text + "”")); c.appendChild(q);
+      c.appendChild(el("figcaption", null, r.name));
+      reviewGrid.appendChild(c);
+    });
+  }
+
   /* ---------- product page ---------- */
   var root = document.getElementById("product-root");
   function renderProduct() {
